@@ -23,16 +23,10 @@
                   <td style="padding:2.5%; width:60%; vertical-align:middle;">
                     <p class="name" style="text-align: center;">Jaeyoun Choi</p>
                     <p>
-                      I'm a Ph.D. student at MIT advised by 
-                      Professor <a href="https://aeroastro.mit.edu/people/chuchu-fan/">Chuchu Fan</a>. 
-                      Before I joined MIT, I served as the Chief Technical Officer at 
-                      <a href="https://www.neumafit.com/">Neumafit Corporation</a>, where I focused on developing an AI-powered wearable mask for cardiorespiratory analysis. 
-                      Prior to that, I completed my B.S. and M.S. in Mechanical Engineering at Seoul National University, conducting research at the 
-                      <a href="https://softrobotics.snu.ac.kr/">Soft Robotics and Bionics Laboratory</a>.
-                      
+                      I'm a Ph.D. candidate at MIT advised by Professor <a href="https://aeroastro.mit.edu/people/chuchu-fan/">Chuchu Fan</a>. Previously, I was CTO of <a href="https://www.neumafit.com/">Neumafit Corporation</a>, building an AI-powered wearable mask for cardiorespiratory analysis, and received my B.S. and M.S. in Mechanical Engineering from Seoul National University (<a href="https://softrobotics.snu.ac.kr/">Soft Robotics and Bionics Laboratory</a>).
                     </p>
                     <p>
-                      My long-term research goal is to develop robots as a universal solution for all tasks requiring physical interaction. Multi-robot systems hold immense potential for enhancing robotic capabilities. Specifically, in my Ph.D. studies, I aim to explore multi-robot collaborative systems where multiple robots physically cooperate to transport and manipulate objects with safety, robustness, and adaptability.
+                      My long-term research goal is to develop robots as a universal solution for all tasks requiring physical interaction. During my undergraduate and master's studies, I explored hardware, focusing on soft robotics and wearable robots. Over the last two years at MIT, I have explored reinforcement learning and multi-robot physical collaboration. Currently, I am working on making manipulation safe on long, constrained tasks.
                     </p>
                     <p style="text-align:center;">
                       <a href="mailto:cjy0051@mit.edu">Email</a> &nbsp;/&nbsp;
@@ -52,13 +46,100 @@
           </td>
         </tr>
 
+        <!-- Preprints Section -->
+        <tr>
+          <td style="padding:20px; text-align:left;">
+            <h2>Preprints</h2>
+          </td>
+        </tr>
+
+        <!-- Preprint 1: Rehearse, Then Act -->
+        <tr>
+          <td style="padding:20px;">
+            <table style="width:100%; border-spacing:0;">
+              <tbody>
+                <tr>
+                  <td style="width:25%; text-align:center;">
+                    <a href="images_jy/RehearseThenAct.jpg">
+                      <img src="images_jy/RehearseThenAct.jpg" alt="Propose, rehearse in a digital twin, then execute on the real robot" style="width:100%;">
+                    </a>
+                  </td>
+                  <td style="width:75%; padding-left:20px;">
+                    <!-- TODO: once the arXiv listing is live, link the title and replace "arXiv (coming soon)" with <a href="https://arxiv.org/abs/XXXX.XXXXX">arXiv</a> -->
+                    <span class="papertitle">Rehearse, Then Act: Safe, Constrained Long-Horizon Manipulation with a Digital Twin</span>
+                    <br>
+                    <strong>Jaeyoun Choi</strong>, H M Sabbir Ahmad, Mingxin Yu, Ruixiao Yang, Anjali Parashar, Chuchu Fan<br>
+                    <em>Submitted to Robotics: Science and Systems (RSS)</em>, 2027<br>
+                    arXiv (coming soon)
+                    <p>
+                      A step that is feasible now can leave too little space or time for later steps. We rehearse VLM-written programs in a camera-built digital twin before execution and repair refused plans by search, raising success from 13.3% to 93.3% on a constrained shelf-packing task and succeeding in all five real-robot layouts.
+                    </p>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Preprint 2: BRACE -->
+        <tr>
+          <td style="padding:20px;">
+            <table style="width:100%; border-spacing:0;">
+              <tbody>
+                <tr>
+                  <td style="width:25%; text-align:center;">
+                    <img src="images_jy/BRACE.jpg" alt="Crazyflie trajectory from start to target between unsafe regions" style="width:100%;">
+                  </td>
+                  <td style="width:75%; padding-left:20px;">
+                    <!-- TODO: add journal link and volume/pages once accepted -->
+                    <a href="https://arxiv.org/abs/2611.10938">
+                      <span class="papertitle">BRACE: Belief-guided Residual Adaptive Control for Safe Navigation under Unknown Disturbances</span>
+                    </a>
+                    <br>
+                    <strong>Jaeyoun Choi</strong>, Niklas Schmid, Oswin So, Augustinos D. Saravanos, Chuchu Fan<br>
+                    <em>arXiv preprint arXiv:2611.10938</em>, 2026. Under review at IEEE Robotics and Automation Letters<br>
+                    <a href="https://arxiv.org/abs/2611.10938">arXiv</a>
+                    <p>
+                      A quadrotor infers a belief over unknown, spatially varying disturbances and adapts its reference with a residual policy. On hardware, BRACE reaches the goal in 29 of 40 trials versus 15 of 40 for a belief-free baseline.
+                    </p>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Preprint 3: reach-avoid control architectures -->
+        <tr>
+          <td style="padding:20px;">
+            <table style="width:100%; border-spacing:0;">
+              <tbody>
+                <tr>
+                  <td style="width:25%; text-align:center;">
+                    <img src="images_jy/ReachAvoid.jpg" alt="Quadcopter trajectories through a labyrinth, successful in green and unsuccessful in red" style="width:100%;">
+                  </td>
+                  <td style="width:75%; padding-left:20px;">
+                    <a href="https://arxiv.org/abs/2601.16290">
+                      <span class="papertitle">Maximizing Reach-Avoid Probabilities for Linear Stochastic Systems via Control Architectures</span>
+                    </a>
+                    <br>
+                    Niklas Schmid, <strong>Jaeyoun Choi</strong>, Oswin So, Chuchu Fan<br>
+                    <em>arXiv preprint arXiv:2601.16290</em>, 2026. Under review at IEEE Transactions on Automatic Control<br>
+                    <a href="https://arxiv.org/abs/2601.16290">arXiv</a>
+                    <p>
+                      A model predictive controller tracks references while a policy computed by dynamic programming updates those references online to maximize the reach-avoid probability. Validated on a perturbed 12D quadcopter model in cluttered environments.
+                    </p>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </td>
+        </tr>
+
         <!-- Research Section -->
         <tr>
           <td style="padding:20px; text-align:left;">
-            <h2>Journal Publication</h2>
-            <!-- <p>
-              My engineering journey fostered a profound love for designing robotic systems with innovative mechanisms, understanding their behavior through theoretical modeling, and applying this knowledge to control the robot effectively.
-            </p> -->
+            <h2>Journal Publications</h2>
           </td>
         </tr>
 
@@ -83,7 +164,7 @@
                     <a href="https://github.com/JY-HIM4U/DGPPO_MRTransport">Code</a> &nbsp;/&nbsp;
                     <a href="https://doi.org/10.1109/LRA.2026.3715346">DOI</a>
                     <p>
-                      A team of drones carries a shared payload on compliant cables and delivers it to a goal pose while avoiding obstacles sensed onboard by LiDAR. I trained the policy with a CBF-based safe reinforcement learning method, randomizing both cable stiffness and team size during training, so that a single policy scales to any team size and transfers to hardware zero-shot with no real-world fine-tuning.
+                      A team of drones carries a cable-suspended payload to a goal while avoiding obstacles sensed by onboard LiDAR. A single CBF-based safe RL policy scales across team sizes and transfers to hardware zero-shot.
                     </p>
                   </td>
                 </tr>
@@ -106,12 +187,12 @@
                       <span class="papertitle">Parameter-Robust MPPI for Safe Online Learning of Unknown Parameters</span>
                     </a>
                     <br>
-                    Matti Vahs, <strong>Jaeyoun Choi</strong>, Nicolas Schmid, Jana Tumova, Chuchu Fan<br>
+                    Matti Vahs, <strong>Jaeyoun Choi</strong>, Niklas Schmid, Jana Tumova, Chuchu Fan<br>
                     <em>IEEE Robotics and Automation Letters</em>, vol. 11, no. 4, pp. 3931-3938, 2026<br>
                     <a href="https://ieeexplore.ieee.org/document/11373877">Paper</a> &nbsp;/&nbsp;
                     <a href="https://doi.org/10.1109/LRA.2026.3662531">DOI</a>
                     <p>
-                      A sampling-based predictive controller that stays safe while it learns unknown system parameters online, hedging against parametric uncertainty instead of assuming a nominal model.
+                      A sampling-based predictive controller that stays safe while learning unknown system parameters online.
                     </p>
                   </td>
                 </tr>
@@ -138,7 +219,7 @@
                     <em>Vehicles</em>, vol. 8, art. no. 172, 2026<br>
                     <a href="https://doi.org/10.3390/vehicles8080172">Paper</a>
                     <p>
-                      A modeling approach that couples known physics with a learned residual network, so that the model remains physically consistent where the dynamics are known and data-driven only where they are not.
+                      A model that couples known physics with a learned residual network, staying physically consistent where the dynamics are known.
                     </p>
                   </td>
                 </tr>
@@ -165,7 +246,7 @@
                     <em>Science Robotics</em>, 2024<br>
                     <a href="https://www.youtube.com/watch?v=o9FIxe8q-Ts&t=30s">YouTube</a>
                     <p>
-                      I developed a wearable robot that assists various lifting tasks and enhances spinal safety. I verified the BBEX with human subject experiments and musculoskeletal analysis using OpenSim. I theoretically analyzed the potential to reduce risk factors for back injuries.
+                      I developed a wearable robot that assists lifting and protects the spine, and validated it with human-subject experiments and OpenSim musculoskeletal analysis.
                     </p>
                   </td>
                 </tr>
@@ -219,7 +300,7 @@
                     <em>Smart Materials and Structures</em>, 2021<br>
                     <a href="https://www.youtube.com/watch?v=CejCuEYY17s">YouTube</a>
                     <p>
-                      I fabricated the self-folding elastomer sheets using polymer molding and CNC machining. I conducted tensile tests and baking experiments to analyze the repeatability of the polymer.
+                      I fabricated the self-folding elastomer sheets and characterized their repeatability with tensile and baking tests.
                     </p>
                   </td>
                 </tr>
@@ -228,17 +309,14 @@
           </td>
         </tr>
 
-        <!-- Ongoing Projects Section -->
+        <!-- Earlier Projects Section -->
         <tr>
           <td style="padding:20px;">
-            <h2>Ongoing Projects</h2>
-            <p>
-              Studies in this section are currently in progress and confidential. Therefore, I uploaded information containing only brief outcomes. If you have any additional questions, please email me.
-            </p>
+            <h2>Earlier Projects</h2>
           </td>
         </tr>
 
-        <!-- Ongoing Project 1 -->
+        <!-- Earlier Project 1 -->
         <tr>
           <td style="padding:20px;">
             <table style="width:100%; border-spacing:0;">
@@ -248,11 +326,11 @@
                     <img src="images_jy/profile-image.webp" alt="Neumafit" style="width:100%;">
                   </td>
                   <td style="width:75%; padding-left:20px;">
-                    <span class="papertitle">Estimation of Pulmonary Oxygen Uptake (VO2) and Carbon Dioxide Production (VCO2) via Deep Learning based on Transfer Learning. </span>
+                    <span class="papertitle">Estimation of Pulmonary Oxygen Uptake (VO2) and Carbon Dioxide Production (VCO2) via Deep Learning based on Transfer Learning</span>
                     <br>
                     <strong>Jaeyoun Choi</strong>, Jaehoon Kim, Hyunji Kim, Jinmo Kim, Yoon-young Choi, Jooeun Ahn<br>
                     <p>
-                      I developed deep-learning algorithm based on gated recurrent unit (GRU) for VO2 and VCO2 estimation. This algorithm is implemented in <a href="https://www.neumafit.com/">Neumafit Pacer</a>.
+                      I developed a GRU-based model that estimates VO2 and VCO2 from a wearable mask; it ships in <a href="https://www.neumafit.com/">Neumafit Pacer</a>.
                     </p>
                   </td>
                 </tr>
@@ -261,7 +339,7 @@
           </td>
         </tr>
 
-        <!-- Ongoing Project 2 -->
+        <!-- Earlier Project 2 -->
         <tr>
           <td style="padding:20px;">
             <table style="width:100%; border-spacing:0;">
@@ -277,7 +355,7 @@
                     <em>Outstanding MS Thesis Paper & Presentation Award, Seoul National University</em>, 2023<br>
                     <a href="https://youtu.be/S405tsNhp4c">YouTube</a>
                     <p>
-                      I designed an inertia-driven swimming robot mimicking the C-start maneuvers of fish. I integrated a LiDAR sensor into the swimming robot, enabling it to recognize and rapidly avoid approaching obstacles.
+                      I designed an inertia-driven swimming robot that mimics the C-start of fish and uses onboard LiDAR to rapidly avoid approaching obstacles.
                     </p>
                   </td>
                 </tr>
